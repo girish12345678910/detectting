@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Ripeness Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>🍎 Food Ripeness Dashboard</h1>
+  </header>
+
+  <main id="grid"></main>
+
+  <div id="toast" class="toast" hidden></div>
+
+  <template id="card-template">
+    <article class="card">
+      <div class="card-header">
+        <h2 class="card-title"></h2>
+        <span class="badge"></span>
+      </div>
+      <div class="gauge-container"></div>
+      <ul class="meta-list">
+        <li><span class="meta-label">Ethylene:</span> <span class="meta-value gas"></span></li>
+        <li><span class="meta-label">Temp:</span> <span class="meta-value temp"></span></li>
+        <li><span class="meta-label">Humidity:</span> <span class="meta-value humidity"></span></li>
+        <li><span class="meta-label">Updated:</span> <span class="meta-value time"></span></li>
+      </ul>
+    </article>
+  </template>
+
+  <template id="skeleton-template">
+    <article class="card skeleton">
+      <div class="card-header">
+        <div class="skeleton-title"></div>
+        <div class="skeleton-badge"></div>
+      </div>
+      <div class="skeleton-gauge"></div>
+      <ul class="meta-list">
+        <li class="skeleton-line"></li>
+        <li class="skeleton-line"></li>
+        <li class="skeleton-line"></li>
+        <li class="skeleton-line"></li>
+      </ul>
+    </article>
+  </template>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
